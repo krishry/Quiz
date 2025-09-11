@@ -1,3 +1,5 @@
+#using match statement
+
 print("Hello! Welcome to a fun quiz game")
 i=0
 score=0
@@ -32,7 +34,7 @@ while i<5:
             else:
                 print("Incorrect, the correct answer was 'a'")
         case 2:
-            Q3="""Q3) What is th national animal of scotland
+            Q3="""Q3) What is the national animal of scotland
                   Your options are:
                   a. Panther         b. Falcon        c. Unicorn       d. Reindeer """
             x=input(Q3).lower()
@@ -45,7 +47,7 @@ while i<5:
             else:
                 print("Incorrect, the correct answer was 'c'")
         case 3:
-            Q4="""Q4) Which planet is the hottest in the solar system?
+            Q4="""Q4) Which planet is the hottest in the solar system
                   Your options are:
                   a. Mercury         b. Venus        c. Jupiter       d. Mars """
             x=input(Q4).lower()
